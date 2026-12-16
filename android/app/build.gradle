@@ -1,10 +1,10 @@
 apply plugin: 'com.android.application'
 
 android {
-    namespace = "com.carlsonmichael.zombieshooter"
+    namespace = "com.koiflame.zombieshooter"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.carlsonmichael.zombieshooter"
+        applicationId "com.koiflame.zombieshooter"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1

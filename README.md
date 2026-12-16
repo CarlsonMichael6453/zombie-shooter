@@ -1,10 +1,8 @@
 # Zombie Shooter
 
-A flashlight-lit 3D horror shooter for phone browsers and desktop. Mature 17+.
+A flashlight-lit 3D horror shooter for phone browsers and desktop. Mature 17+. From KoiFlame Studios LLC.
 
-Play it at [https://carlsonmichael6453.github.io/zombie-shooter/](https://carlsonmichael6453.github.io/zombie-shooter/).
-
-On an iPhone, open that link in Safari, tap Share, then **Add to Home Screen**. It launches fullscreen in landscape. If the phone is portrait, the game asks you to rotate it.
+Play the GitHub Pages build of this repository. On an iPhone, open that site in Safari, tap Share, then **Add to Home Screen**. It launches fullscreen in landscape. If the phone is portrait, the game asks you to rotate it.
 
 ## Controls
 
@@ -60,7 +58,7 @@ GitHub Actions deploys `main` to GitHub Pages (`.github/workflows/pages.yml`). I
 
 ## Native app
 
-One Capacitor project wraps that web build. App id `com.carlsonmichael.zombieshooter`, display name **Zombie Shooter**.
+One Capacitor project wraps that web build for KoiFlame Studios LLC. App id `com.koiflame.zombieshooter`, display name **Zombie Shooter**.
 
 On device the app is landscape-only, fullscreen (status and navigation bars hidden), and the web view still uses the notch safe-area insets. The screen stays awake while a run is in progress. Leaving the app pauses the sim and suspends audio; coming back resumes both. The first tap (Enter the Dark, or any tap) creates the iOS audio context inside the gesture so sound can start. All art and audio are copied into the app, so a run does not need a network.
 
