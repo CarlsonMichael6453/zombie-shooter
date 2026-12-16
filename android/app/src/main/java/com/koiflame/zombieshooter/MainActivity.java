@@ -1,4 +1,4 @@
-package com.carlsonmichael.zombieshooter;
+package com.koiflame.zombieshooter;
 
 import android.os.Bundle;
 import androidx.core.view.WindowCompat;

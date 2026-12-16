@@ -2,6 +2,7 @@
   "name": "zombie-shooter",
   "private": true,
   "version": "1.0.0",
+  "author": "KoiFlame Studios LLC",
   "type": "module",
   "scripts": {
     "dev": "vite",
